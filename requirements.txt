@@ -1,0 +1,9 @@
+torch
+torchvision
+tensorflow
+segmentation-models-pytorch
+albumentations
+opencv-python
+matplotlib
+tqdm
+numpy
